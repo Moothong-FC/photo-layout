@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "เรียงภาพ",
+      "hasCanvas": false,
+      "bodyTextLen": 813,
+      "bodyTextHash": "a2dabfb37ab50f8956440e3de51c8df03a842474adf8af33177b4e0b00f40bed",
+      "bodyTextPrefix": "เรียงภาพ จัดภาพ 8 ใบบนกระดาษ A4 พิมพ์ PDF พื้นหลังหน้ากระดาษ วาง",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "เรียงภาพ",
+      "hasCanvas": false,
+      "bodyTextLen": 790,
+      "bodyTextHash": "395d11945e1823e9c4f257f75ee506d40aa197e141e96739a043e51c38839345",
+      "bodyTextPrefix": "เรียงภาพ พิมพ์ PDF พื้นหลังหน้ากระดาษ วางเต็มหน้า แล้วทำให้จาง เ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
